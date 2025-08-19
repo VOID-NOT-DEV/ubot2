@@ -49,7 +49,7 @@ VERCEL_TOKEN = os.getenv("VERCEL_TOKEN")
 EMOJI_LIST = ["🔥", "💥", "✨", "🌟", "⚡", "🍀", "🎯", "🎉", "🌈", "💎", "🚀", "💫", "🧲", "🌪️", "🧨"] #ubah aja
 DEPLOY_PATH = "./vercel_temp"
 bl_file = "blacklist.json" #B
-session_file = "userbot2.session" #A sama B sama ini jangan di ubah
+session_file = "userbot3.session" #A sama B sama ini jangan di ubah
 
 def get_akses_list():
     try:
